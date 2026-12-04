@@ -1,6 +1,6 @@
 ### project2528-ner
 
-NER mittels [sbb_ner](https://github.com/qurator-spk/sbb_ner) auf Volltexten aus dem SPUNK-Projekt (Stichprobe):
+NER mittels [sbb_ner](https://github.com/qurator-spk/sbb_ner) und EL mittels [sbb_ned](https://github.com/qurator-spk/sbb_ned) auf Volltexten aus dem SPUNK-Projekt (Stichprobe):
 
 -   Königsberger Hartungsche Zeitung (ZDB-O-ID: 2812988-X)
 -   Berliner Börsen-Zeitung (ZDB-O-ID: 2436020-X)
